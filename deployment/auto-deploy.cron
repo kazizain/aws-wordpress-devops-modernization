@@ -1,0 +1,1 @@
+*/5 * * * * PATH=/usr/local/bin:/usr/bin:/bin /home/ubuntu/aws-wordpress-devops-modernization/scripts/auto-deploy.sh >> /home/ubuntu/wordpress-cd.log 2>&1
