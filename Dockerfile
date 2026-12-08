@@ -23,3 +23,6 @@ USER www-data
 
 # Step 7: Document Apache port
 EXPOSE 8080
+USER root
+RUN a2enmod headers && echo 'Header always set X-App-Version "2"' > /etc/apache2/conf-enabled/version.conf
+USER www-data
