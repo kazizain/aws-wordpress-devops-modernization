@@ -279,8 +279,8 @@ Supporting measurements are available under:
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/kazizain/azure-wordpress-aks-modernization.git
-cd azure-wordpress-aks-modernization
+git clone https://github.com/kazizain/aws-wordpress-devops-modernization.git
+cd aws-wordpress-devops-modernization
 ```
 
 ### Step 2 — Configure Environment Variables
@@ -367,7 +367,7 @@ Backup files are stored locally in the ignored `backups/` directory and are not 
 ## 📂 Repository Structure
 
 ```text
-azure-wordpress-aks-modernization/
+aws-wordpress-devops-modernization/
 ├── Dockerfile
 ├── docker-compose.yml
 ├── .dockerignore
